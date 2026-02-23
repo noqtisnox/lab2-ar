@@ -1,0 +1,11 @@
+Model Information:
+* title:	Mana Lantern - WorldSkills 2022
+* source:	https://sketchfab.com/3d-models/mana-lantern-worldskills-2022-a13a9a93f3934407907ea90af3846762
+* author:	Paris Mutter (https://sketchfab.com/octrs)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Mana Lantern - WorldSkills 2022" (https://sketchfab.com/3d-models/mana-lantern-worldskills-2022-a13a9a93f3934407907ea90af3846762) by Paris Mutter (https://sketchfab.com/octrs) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
